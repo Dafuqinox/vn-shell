@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <title>VN Shell Working</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div id="app" class="app">
+    <div id="bg" class="layer bg" aria-hidden="true"></div>
+
+    <div id="stage" class="layer stage" aria-hidden="true">
+      <img id="sprLeft" class="sprite left" alt="" />
+      <img id="sprCenter" class="sprite center" alt="" />
+      <img id="sprRight" class="sprite right" alt="" />
+    </div>
+
+    <header class="hud">
+      <button id="btnMenu" class="hudBtn" aria-label="Open menu">☰</button>
+      <div id="badge" class="badge"></div>
+    </header>
+
+    <section id="dialogue" class="dialogue" aria-label="Dialogue box">
+      <div class="nameRow">
+        <div id="speaker" class="speaker"></div>
+        <div class="spacer"></div>
+        <button id="btnQS" class="miniBtn" title="Quick Save">QS</button>
+        <button id="btnQL" class="miniBtn" title="Quick Load">QL</button>
+      </div>
+      <div id="text" class="text"></div>
+      <div id="choices" class="choices"></div>
+      <div class="hint">Click / Tap / Space</div>
+    </section>
+
+    <div id="overlay" class="overlay" aria-hidden="true"></div>
+    <div id="modal" class="modal" aria-hidden="true"></div>
+  </div>
+
+  <!-- No modules, no fetch: this works even if you open index.html directly. -->
+  <script src="data/story.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
